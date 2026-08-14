@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Todo Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">✓</div>
+            <div>
+                <h2>TaskFlow</h2>
+                <p>Smart Task Manager</p>
+            </div>
+        </div>
+
+        <button id="themeBtn" class="theme-btn">🌙</button>
+    </header>
+
+
+    <main class="container">
+
+        <!-- Welcome Section -->
+
+        <section class="welcome">
+            <div>
+                <p class="small-title">YOUR PRODUCTIVITY DASHBOARD</p>
+                <h1>Stay organized.<br><span>Get things done.</span></h1>
+                <p class="description">
+                    Manage your daily tasks, track your progress and
+                    stay focused on what matters most.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- Statistics -->
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-icon blue">📋</div>
+                <div>
+                    <p>Total Tasks</p>
+                    <h2 id="totalTasks">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">⏳</div>
+                <div>
+                    <p>Active Tasks</p>
+                    <h2 id="activeTasks">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">✓</div>
+                <div>
+                    <p>Completed</p>
+                    <h2 id="completedTasks">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon purple">📈</div>
+                <div>
+                    <p>Progress</p>
+                    <h2 id="progressPercent">0%</h2>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Progress -->
+
+        <section class="progress-section">
+
+            <div class="progress-header">
+                <h3>Today's Progress</h3>
+                <span id="progressText">0 of 0 completed</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+
+        </section>
+
+
+        <!-- Todo App -->
+
+        <section class="todo-section">
+
+            <div class="todo-header">
+                <div>
+                    <h2>My Tasks</h2>
+                    <p>Create and manage your tasks</p>
+                </div>
+
+                <button id="clearCompleted" class="clear-completed">
+                    Clear Completed
+                </button>
+            </div>
+
+
+            <!-- Add Task -->
+
+            <div class="add-task">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What do you need to accomplish?"
+                >
+
+                <input
+                    type="date"
+                    id="taskDate"
+                >
+
+                <button id="addBtn">
+                    + Add Task
+                </button>
+
+            </div>
+
+
+            <!-- Search -->
+
+            <div class="search-box">
+
+                <span>🔍</span>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search tasks..."
+                >
+
+            </div>
+
+
+            <!-- Filters -->
+
+            <div class="filters">
+
+                <button class="filter active" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter" data-filter="active">
+                    Active
+                </button>
+
+                <button class="filter" data-filter="completed">
+                    Completed
+                </button>
+
+            </div>
+
+
+            <!-- Task List -->
+
+            <ul id="taskList"></ul>
+
+
+            <!-- Empty State -->
+
+            <div id="emptyState" class="empty-state">
+
+                <div class="empty-icon">📝</div>
+
+                <h3>No tasks found</h3>
+
+                <p>
+                    Add a new task to start being productive.
+                </p>
+
+            </div>
+
+
+            <!-- Bottom -->
+
+            <div class="todo-footer">
+
+                <span id="taskCount">
+                    0 tasks remaining
+                </span>
+
+                <button id="clearAll">
+                    Clear All
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            © 2026 TaskFlow · Built with HTML, CSS & JavaScript
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
